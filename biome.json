@@ -44,5 +44,10 @@
         "formatter": {
             "quoteStyle": "double"
         }
+    },
+    "yaml": {
+        "formatter": {
+            "bracketSpacing": false
+        }
     }
 }
