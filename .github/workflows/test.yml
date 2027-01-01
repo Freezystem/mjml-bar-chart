@@ -44,7 +44,7 @@ jobs:
                   git log --pretty='- %h %s by %aN' --no-merges $(git describe --tags --abbrev=0 @^)..@ >> CHANGELOG.md
 
             - name: Pre Release
-              uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+              uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
               if: github.ref_type == 'tag'
               with:
                   body_path: CHANGELOG.md
